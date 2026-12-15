@@ -1,0 +1,2 @@
+export const sentence =
+  "Good news: the hard part was finished by Monday. The other four days were me opening the file, reading it, closing it again, and calling that progress - which, I admit, is also how I run meetings.";
